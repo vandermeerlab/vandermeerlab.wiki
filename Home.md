@@ -1,1 +1,1 @@
-Welcome to the vandermeerlab wiki!
+This is for discussing code, not for other lab stuff (in the [main lab wiki](www.vandermeerlab.org/wiki))
