@@ -1,1 +1,1 @@
-This is for discussing code, not for other lab stuff (in the [main lab wiki](www.vandermeerlab.org/wiki))
+This is for discussing code, not for other lab stuff (in the [main lab wiki](http://www.vandermeerlab.org/wiki))
